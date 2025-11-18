@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "TCSabc",
+    "industry": "Technology",
+    "location": "USA"
+  },
+  {
+    "id": 2,
+    "name": "Infosys edf",
+    "industry": "Agriculture",
+    "location": "Canada"
+  },
+  {
+    "id": 3,
+    "name": "FLM",
+    "industry": "Healthcare",
+    "location": "UK"
+  },
+  {
+  "id": 4,
+  "name": "Wipro ghi",
+  "industry": "Renewable Energy",
+  "location": "Germany"
+},
+{
+  "id": 5,
+  "name": "capgemini jkl",
+  "industry": "Finance",
+  "location": "USA"
+},
+{
+  "id": 6,
+  "name": "Tech mahindra mno",
+  "industry": "Education",
+  "location": "Australia"
+}
+]
